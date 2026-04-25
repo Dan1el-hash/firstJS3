@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Проверка числа</title>
+</head>
+<body>
+
+<input type="number" id="num">
+<button onclick="checkNumber()">Проверить</button>
+
+<p id="output"></p>
+
+<script>
+  function checkNumber() {
+    const value = Number(document.getElementById('num').value);
+
+    if (value > 100) {
+      document.getElementById('output').textContent = value;
+    } else {
+      console.log(value);
+    }
+  }
+</script>
+
+</body>
+</html>
+    
